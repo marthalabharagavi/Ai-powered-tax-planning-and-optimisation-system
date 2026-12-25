@@ -1,0 +1,6 @@
+{
+  "name": "ArthaTax — FY 2025–26 Tax Planning Assistant",
+  "description": "An AI-powered Indian income tax planning and optimisation workbench for FY 2025–26 (AY 2026–27) with Old vs New Regime comparison, deduction analysis, Gemini advisory, and a 5-module interactive curriculum.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
